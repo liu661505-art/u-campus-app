@@ -1,0 +1,22 @@
+# 本地配置与凭据（绝对不要提交）
+config.ini
+config.ini.broken
+cookies.json
+session.json
+日志/
+docs/_geom.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.git-commit-msg.txt

@@ -1,0 +1,44 @@
+MIT License
+
+Copyright (c) 2026 U校园自动刷课 contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--------------------------------------------------------------------------
+第三方作品与致谢
+--------------------------------------------------------------------------
+
+1. Duster-Cule/UnipusHelperPro (MIT)
+   https://github.com/Duster-Cule/UnipusHelperPro
+   本项目的 U校园 协议实现（登录流程、12 个接口定义、答案解密算法、
+   交卷请求体结构）参考并重写了该项目的 Java 实现。原始版权归其作者所有，
+   同样以 MIT 许可发布。
+
+2. uxudjs/UnipusAIAutoPlayer (GPL-3.0)
+   https://github.com/uxudjs/UnipusAIAutoPlayer
+   本项目的"刷时长/节奏控制"设计思路参考该项目，但**未包含其源代码**，
+   不构成 GPL 衍生作品。若你需要在浏览器里刷学习时长，请直接使用该项目。
+
+--------------------------------------------------------------------------
+免责声明
+--------------------------------------------------------------------------
+
+本软件仅供个人学习与技术研究使用。使用本软件产生的任何后果（包括但不限于
+账号被限制、成绩受影响、违反学校或平台规定）由使用者自行承担。作者不对
+使用本软件造成的任何直接或间接损失负责。详见 免责声明.md。
